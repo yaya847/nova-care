@@ -1,0 +1,41 @@
+# Dépendances (se réinstallent avec « npm install »)
+node_modules/
+
+# Fichiers générés (installateur .exe : à publier dans « Releases » sur GitHub, pas dans le code)
+dist/
+out/
+*.blockmap
+
+# Raccourci créé automatiquement (contient le chemin de ton PC)
+Nova Care.lnk
+*.lnk
+
+# Images de travail : on ne garde que le logo final (les autres peuvent être sous licence d'un site)
+img/*
+!img/logo-final.png
+
+# Journaux, fichiers de crash, données temporaires
+*.log
+npm-debug.log*
+*.dmp
+*.tmp
+
+# Secrets et réglages personnels (clé API, etc.)
+.env
+.env.*
+*.key
+settings.json
+claude-cache.json
+archives.json
+derniere-analyse.json
+crash-alert.json
+
+# Outils / éditeurs
+.claude/
+.vscode/
+.idea/
+
+# Fichiers système Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
